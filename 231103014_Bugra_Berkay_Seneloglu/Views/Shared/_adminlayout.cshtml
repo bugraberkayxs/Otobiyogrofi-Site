@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewBag.Title - Admin Paneli</title>
+    <link rel="stylesheet" href="~/Content/bootstrap.min.css" />
+    <link href="~/css/admin.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Admin Paneli</h1>
+            <nav>
+                <ul class="nav nav-pills">
+                    <li>@Html.Raw("<a href='/Anasayfas'>Ana Sayfa</a>")</li>
+                    <li>@Html.Raw("<a href='/Ozgecmis1'>Özgeçmiş</a>")</li>
+                    <li>@Html.Raw("<a href='/Ozgecmiskitaps'>Özgeçmiş Kitapl</a>")</li>
+                    <li>@Html.Raw("<a href='/Otobiyografis'>Oto Biyografi</a>")</li>
+                    <li>@Html.Raw("<a href='/Grupsirketleris'>Grup Şirketleri</a>")</li>
+
+                </ul>
+            </nav>
+        </header>
+        <main>
+            @RenderBody()
+        </main>
+        <footer>
+            <p>&copy; @DateTime.Now.Year - Admin Paneli</p>
+        </footer>
+    </div>
+    <script src="~/Scripts/jquery-3.6.0.min.js"></script>
+    <script src="~/Scripts/bootstrap.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
